@@ -19,14 +19,25 @@
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=go,py,java,bash" alt="Go, Python, Java, Bash"/>
+  <img src="https://skillicons.dev/icons?i=go,py,java,cpp,js,bash" alt="Go, Python, Java, C++, JavaScript, Bash"/>
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL"/>
+</p>
+
+**Frameworks**
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nextjs,nodejs,react" alt="Spring Boot, Next.js, Node.js, React"/>
+  <br/>
+  <img src="https://img.shields.io/badge/AJAX-005571?style=for-the-badge&logo=ajax&logoColor=white" alt="AJAX"/>
 </p>
 
 **Cloud and infrastructure**
 <p>
-  <img src="https://skillicons.dev/icons?i=kubernetes,docker,helm,terraform,ansible" alt="Kubernetes, Docker, Helm, Terraform, Ansible"/>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,linux" alt="Kubernetes, Docker, Terraform, Ansible, Linux"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,linux" alt="AWS, GCP, Azure, Linux"/>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure" alt="AWS, GCP, Azure"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm"/>
 </p>
 
 **Observability**
@@ -34,14 +45,16 @@
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" alt="Prometheus, Grafana, Elasticsearch"/>
 </p>
 
-**CI/CD**
+**CI/CD and build**
 <p>
-  <img src="https://skillicons.dev/icons?i=githubactions,jenkins" alt="GitHub Actions, Jenkins"/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,maven,gradle" alt="Git, GitHub, GitHub Actions, Jenkins, Maven, Gradle"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white" alt="Azure DevOps"/>
 </p>
 
 **Data**
 <p>
-  <img src="https://skillicons.dev/icons?i=kafka,postgres,redis" alt="Kafka, PostgreSQL, Redis"/>
+  <img src="https://skillicons.dev/icons?i=kafka,postgres,mysql,mongodb,redis" alt="Kafka, PostgreSQL, MySQL, MongoDB, Redis"/>
 </p>
 
 **Machine learning and AI**
@@ -51,4 +64,11 @@
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+</p>
+
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,postman" alt="VS Code, Postman"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
 </p>
