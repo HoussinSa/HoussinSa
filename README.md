@@ -19,7 +19,7 @@
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=go,py,java,cpp,js,bash" alt="Go, Python, Java, C++, JavaScript, Bash"/>
+  <img src="https://skillicons.dev/icons?i=go,rust,py,java,cpp,js,bash" alt="Go, Rust, Python, Java, C++, JavaScript, Bash"/>
   <br/>
   <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL"/>
 </p>
