@@ -10,7 +10,7 @@
 
 ### 🚀 About me
 - ☸️ I build and run infrastructure: **Kubernetes**, **observability** (Prometheus, Grafana, Thanos), **CI/CD** and **distributed systems**
-- 🧠 Currently learning how **LLMs are served on Kubernetes**
+- 🤖 Background in **machine learning** (Intelligent Systems specialization at UCI), now learning how **LLMs are served on Kubernetes**
 - 🤝 Always happy to talk infra, reliability and platform engineering
 
 ---
@@ -44,3 +44,11 @@
   <img src="https://skillicons.dev/icons?i=kafka,postgres,redis" alt="Kafka, PostgreSQL, Redis"/>
 </p>
 
+**Machine learning and AI**
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="PyTorch, TensorFlow, scikit-learn"/>
+  <br/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+</p>
